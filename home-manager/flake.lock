@@ -229,11 +229,11 @@
         "uv2nix": "uv2nix"
       },
       "locked": {
-        "lastModified": 1798390110,
-        "narHash": "sha256-V/8VD1n85ZNYe3y54XNe/RulFSt4oGNHoNVxm6gEXIY=",
+        "lastModified": 1798464663,
+        "narHash": "sha256-n/kl5LsyKHQ8hGdz/+Bqo9BxP3yHHAZuVwp5ihBCyJk=",
         "owner": "oraios",
         "repo": "serena",
-        "rev": "fe31475aa5f6c5dc8318417f9073a5dae9080262",
+        "rev": "8fbaa08f2eb668316f7e9261fb595fe8f255561e",
         "type": "github"
       },
       "original": {
